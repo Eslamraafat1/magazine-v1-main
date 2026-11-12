@@ -32,3 +32,9 @@ Thumbs.db
 yarn-error.log
 *.zip
 
+
+# local/server artefacts
+cookies.txt
+error_log
+*.log
+.DS_Store
